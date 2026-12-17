@@ -91,7 +91,7 @@ O experimento foi idealizado e construído com o auxílio do claude code
 
 ## 6. Problemas, erros e becos sem saída
 
-
+Limite de pessoas para participar do experimento
 
 ---
 
@@ -145,4 +145,9 @@ Itens que o README declara como não testados:
 
 - Geração de conteúdo em tempo real.
 - Efeito de vídeo e imagem.
+
+
+## 11. O que corrigi neste relatório
+
+A seção 6 estava vazia, o impedimento maior foi a limitação da quantidade de alunos para o experimento
 
